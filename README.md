@@ -85,6 +85,10 @@ Role-based platform for candidates, recruiters and admins: authentication, job d
 
 Winner of Project Showcase 2024, the Blockchain Innovation Competition and the Bot Bonanza Ideathon. Second place at the Vingo Campus Coding Challenge (Top 2 in India).
 
+## GitHub history
+
+My previous GitHub account recorded **2,138 contributions in its last year of activity**, built up over three years of steady work. That account was suspended and I have an appeal open with GitHub support. This account is where my work continues: the repositories here keep their original commit history, and nothing has been backdated.
+
 ## GitHub stats
 
 <div align="center">
