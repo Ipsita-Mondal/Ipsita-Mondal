@@ -89,6 +89,14 @@ Winner of Project Showcase 2024, the Blockchain Innovation Competition and the B
 
 My previous GitHub account recorded **2,138 contributions in its last year of activity**, built up over three years of steady work. That account was suspended and I have an appeal open with GitHub support. This account is where my work continues: the repositories here keep their original commit history, and nothing has been backdated.
 
+<div align="center">
+
+<img src="assets/previous-account-contributions.png" alt="Contribution graph of my previous GitHub account: 2,138 contributions in the last year" width="85%" />
+
+<sub>Screenshot of my previous account's contribution graph. That account is suspended, so this is not activity on this profile.</sub>
+
+</div>
+
 ## GitHub stats
 
 <div align="center">
