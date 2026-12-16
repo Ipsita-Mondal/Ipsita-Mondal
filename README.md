@@ -67,7 +67,7 @@ Compares how OpenAI, Claude, Gemini and Grok rank a brand, using buyer-intent pr
 Retrieves saved notes, links, screenshots and PDFs with hybrid semantic search over pgvector.
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `pgvector` `RAG`
 
-**Talora: AI-powered recruitment and HR platform**
+**Talora: AI-powered recruitment and HR platform** ([frontend](https://github.com/Ipsita-Mondal/Talora-frontend) · [backend](https://github.com/Ipsita-Mondal/Talora-backend))
 Role-based platform for candidates, recruiters and admins: authentication, job discovery, application tracking, interview scheduling and dashboards, with Gemini, Groq and Cohere for AI-assisted workflows.
 `Next.js` `Node.js` `Express` `MongoDB` `Gemini` `Groq` `Cohere`
 
