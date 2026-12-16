@@ -67,11 +67,11 @@ Compares how OpenAI, Claude, Gemini and Grok rank a brand, using buyer-intent pr
 Retrieves saved notes, links, screenshots and PDFs with hybrid semantic search over pgvector.
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `pgvector` `RAG`
 
-**Talora: AI-powered recruitment and HR platform** ([frontend](https://github.com/Ipsita-Mondal/Talora-frontend) · [backend](https://github.com/Ipsita-Mondal/Talora-backend))
+**Talora: AI-powered recruitment and HR platform** ([live demo](https://hr-frontend-54b2.vercel.app) · [frontend](https://github.com/Ipsita-Mondal/Talora-frontend) · [backend](https://github.com/Ipsita-Mondal/Talora-backend))
 Role-based platform for candidates, recruiters and admins: authentication, job discovery, application tracking, interview scheduling and dashboards, with Gemini, Groq and Cohere for AI-assisted workflows.
 `Next.js` `Node.js` `Express` `MongoDB` `Gemini` `Groq` `Cohere`
 
-**More repositories:** [Rumi](https://github.com/Ipsita-Mondal/Rumi) · [Facility Management System](https://github.com/Ipsita-Mondal/facility-management-system) · [Intranote AI](https://github.com/Ipsita-Mondal/Intranote-AI) · [DSA-Cpp](https://github.com/Ipsita-Mondal/DSA-Cpp) · [Acorn](https://github.com/Ipsita-Mondal/Acorn) · [british-auction](https://github.com/Ipsita-Mondal/british-auction) · [docscan-platform](https://github.com/Ipsita-Mondal/docscan-platform) · [PUNCH.IT](https://github.com/Ipsita-Mondal/PUNCH.IT) · [Visual-AI-Agent](https://github.com/Ipsita-Mondal/Visual-AI-Agent) · [Strand](https://github.com/Ipsita-Mondal/Strand) · [Kamai](https://github.com/Ipsita-Mondal/Kamai) · [Portfolio](https://github.com/Ipsita-Mondal/ipsita-portfolio)
+**More repositories:** [Rumi](https://github.com/Ipsita-Mondal/Rumi) · [Facility Management System](https://github.com/Ipsita-Mondal/facility-management-system) · [Intranote AI](https://github.com/Ipsita-Mondal/Intranote-AI) · [DSA-Cpp](https://github.com/Ipsita-Mondal/DSA-Cpp) · [Acorn](https://github.com/Ipsita-Mondal/Acorn) · [british-auction](https://github.com/Ipsita-Mondal/british-auction) ([live](https://british-auction.vercel.app)) · [docscan-platform](https://github.com/Ipsita-Mondal/docscan-platform) · [PUNCH.IT](https://github.com/Ipsita-Mondal/PUNCH.IT) · [Visual-AI-Agent](https://github.com/Ipsita-Mondal/Visual-AI-Agent) · [Strand](https://github.com/Ipsita-Mondal/Strand) · [Kamai](https://github.com/Ipsita-Mondal/Kamai) · [Portfolio](https://ipsita-new-portfolio.vercel.app) ([code](https://github.com/Ipsita-Mondal/ipsita-portfolio))
 
 ## Open source
 
