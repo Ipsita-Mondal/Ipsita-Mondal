@@ -59,7 +59,7 @@ Full-Stack AI Engineer who ships. I have delivered 10+ live products, including 
 
 ## Featured work
 
-**Cyted: multi-LLM AI visibility platform**
+**Cyted: multi-LLM AI visibility platform** ([live demo](https://cyted-neon.vercel.app/) · [code](https://github.com/Ipsita-Mondal/Cyted))
 Compares how OpenAI, Claude, Gemini and Grok rank a brand, using buyer-intent prompts, structured extraction and visibility scoring. Async pipeline on BullMQ and Redis. Received INR 50,000 in funding.
 `Next.js` `TypeScript` `BullMQ` `Redis` `OpenAI` `Claude` `Gemini` `Grok`
 
