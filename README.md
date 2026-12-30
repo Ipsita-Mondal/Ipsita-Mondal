@@ -12,17 +12,21 @@
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## About
 
 Full-Stack AI Engineer who ships. I have delivered 10+ live products, including a platform supporting INR 45L+ in monthly sales. I work hands-on with LLM APIs, RAG and AI agents (OpenAI, LangGraph, MCP), on top of React, Next.js and React Native. Open-source contributor in Go, Python and Kotlin. B.Tech in Computer Science and Engineering, Bennett University (2024 - 2028).
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## What I'm doing now
 
 - Building **Klara**, an AI consultancy assistant (OpenAI, LangGraph), with Airtable automation through its API and MCP, at Workpunkt.
 - Leading a team of 5 that owns a website and an iOS app end to end: scope, delivery and QA.
 - Going deeper on agent tooling and retrieval systems.
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## Experience
 
@@ -33,6 +37,8 @@ Full-Stack AI Engineer who ships. I have delivered 10+ live products, including 
 | SDE Intern (Freelance) | **SVSFood** | Full ecosystem (kiosks, website, rider app, admin console) on React Native, Next.js, Fastify, Supabase, PostgreSQL and Docker on GCP; supports INR 45L+ monthly sales; RAG workflow; POS, payment, DigiLocker and WhatsApp Business integrations |
 | Software Engineer Intern | **Polygnan** (EYFI Platform) | Admin platform on React, REST and PostgreSQL; RabbitMQ background processing; Neo4j graph modeling; selected through the EYFI Ambassador Challenge |
 | Software Engineer Intern | **Kaana AI Technologies** (Influmojo) | GraphQL APIs, OpenAI integration, FastAPI to TypeScript migration; marketplace features with KYC, Exotel OTP, Stripe, email and Zoom |
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## Tech stack
 
@@ -58,6 +64,8 @@ Full-Stack AI Engineer who ships. I have delivered 10+ live products, including 
 <img src="https://skillicons.dev/icons?i=aws,gcp,docker,git,github,githubactions,vercel,playwright,figma,vscode&perline=10" alt="cloud and tooling" />
 
 </div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## Featured work
 
@@ -85,6 +93,8 @@ Role-based platform for candidates, recruiters and admins: authentication, job d
 
 **More repositories:** [Rumi](https://github.com/Ipsita-Mondal/Rumi) · [Facility Management System](https://github.com/Ipsita-Mondal/facility-management-system) · [Intranote AI](https://github.com/Ipsita-Mondal/Intranote-AI) · [Order Supervisor](https://github.com/Ipsita-Mondal/order-supervisor) · [DSA-Cpp](https://github.com/Ipsita-Mondal/DSA-Cpp) · [Acorn](https://github.com/Ipsita-Mondal/Acorn) · [british-auction](https://github.com/Ipsita-Mondal/british-auction) ([live](https://british-auction.vercel.app)) · [docscan-platform](https://github.com/Ipsita-Mondal/docscan-platform) · [PUNCH.IT](https://github.com/Ipsita-Mondal/PUNCH.IT) · [Visual-AI-Agent](https://github.com/Ipsita-Mondal/Visual-AI-Agent) · [Strand](https://github.com/Ipsita-Mondal/Strand) · [Kamai](https://github.com/Ipsita-Mondal/Kamai) · [Portfolio](https://ipsita-new-portfolio.vercel.app) ([code](https://github.com/Ipsita-Mondal/ipsita-portfolio))
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## Open source
 
 | Project | Language | Contribution |
@@ -93,9 +103,13 @@ Role-based platform for candidates, recruiters and admins: authentication, job d
 | Gulliver | Python | Approved PRs: lint rule for join conditions that never link the tables; column validation in incremental models |
 | PlugBrain | Kotlin | Merged PR: fixed invalid subtraction challenges, with unit tests |
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## Recognition
 
 Winner of Project Showcase 2024, the Blockchain Innovation Competition and the Bot Bonanza Ideathon. Second place at the Vingo Campus Coding Challenge (Top 2 in India).
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## GitHub history
 
@@ -108,6 +122,8 @@ My previous GitHub account recorded **2,138 contributions in its last year of ac
 <sub>Screenshot of my previous account's contribution graph. That account is suspended, so this is not activity on this profile.</sub>
 
 </div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## GitHub stats
 
@@ -132,6 +148,6 @@ My previous GitHub account recorded **2,138 contributions in its last year of ac
 
 I build things that work today and don't become a problem six months later.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />
 
 </div>
