@@ -30,6 +30,11 @@ Full-Stack AI Engineer who ships. I have delivered 10+ live products, including 
 
 ## Experience
 
+<img src="assets/experience.svg" width="100%" alt="Experience quest log" />
+
+<details>
+<summary>Read as a table</summary>
+
 | Role | Company | What I worked on |
 |---|---|---|
 | Full-Stack AI Engineer and Team Lead | **Workpunkt** (Berlin, remote) | Klara AI assistant on OpenAI and LangGraph; led a team of 5; shipped the iOS admin app to the App Store; replaced spreadsheets with an AWS student-management platform (reported 60%+ operational gain) |
@@ -37,6 +42,8 @@ Full-Stack AI Engineer who ships. I have delivered 10+ live products, including 
 | SDE Intern (Freelance) | **SVSFood** | Full ecosystem (kiosks, website, rider app, admin console) on React Native, Next.js, Fastify, Supabase, PostgreSQL and Docker on GCP; supports INR 45L+ monthly sales; RAG workflow; POS, payment, DigiLocker and WhatsApp Business integrations |
 | Software Engineer Intern | **Polygnan** (EYFI Platform) | Admin platform on React, REST and PostgreSQL; RabbitMQ background processing; Neo4j graph modeling; selected through the EYFI Ambassador Challenge |
 | Software Engineer Intern | **Kaana AI Technologies** (Influmojo) | GraphQL APIs, OpenAI integration, FastAPI to TypeScript migration; marketplace features with KYC, Exotel OTP, Stripe, email and Zoom |
+
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
