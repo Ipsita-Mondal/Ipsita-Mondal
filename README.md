@@ -14,21 +14,20 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## About
+<a name="about"></a>
+
+<img src="assets/ch-spawn.svg" width="100%" alt="spawn chapter" />
+
+<details>
+<summary>Read as text</summary>
 
 Full-Stack AI Engineer who ships. I have delivered 10+ live products, including a platform supporting INR 45L+ in monthly sales. I work hands-on with LLM APIs, RAG and AI agents (OpenAI, LangGraph, MCP), on top of React, Next.js and React Native. Open-source contributor in Go, Python and Kotlin. B.Tech in Computer Science and Engineering, Bennett University (2024 - 2028).
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## What I'm doing now
-
-- Building **Klara**, an AI consultancy assistant (OpenAI, LangGraph), with Airtable automation through its API and MCP, at Workpunkt.
-- Leading a team of 5 that owns a website and an iOS app end to end: scope, delivery and QA.
-- Going deeper on agent tooling and retrieval systems.
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Experience
+<p align="center"><b>CHAPTER 2: The Quests So Far</b><br/>Every run through the mines taught something new.</p>
 
 <img src="assets/experience.svg" width="100%" alt="Experience quest log" />
 
@@ -47,7 +46,25 @@ Full-Stack AI Engineer who ships. I have delivered 10+ live products, including 
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Tech stack
+<img src="assets/ch-quest.svg" width="100%" alt="quest chapter" />
+
+<details>
+<summary>Read as text</summary>
+
+- Building **Klara**, an AI consultancy assistant (OpenAI, LangGraph), with Airtable automation through its API and MCP, at Workpunkt.
+- Leading a team of 5 that owns a website and an iOS app end to end: scope, delivery and QA.
+- Going deeper on agent tooling and retrieval systems.
+
+</details>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a name="tech-stack"></a>
+
+<img src="assets/ch-inventory.svg" width="100%" alt="inventory chapter" />
+
+<details>
+<summary>Read as text</summary>
 
 <div align="center">
 
@@ -72,9 +89,13 @@ Full-Stack AI Engineer who ships. I have delivered 10+ live products, including 
 
 </div>
 
+</details>
+
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Featured work
+<a name="featured-work"></a>
+
+<img src="assets/ch-builds.svg" width="100%" alt="builds chapter" />
 
 <div align="center">
 
@@ -85,6 +106,11 @@ Full-Stack AI Engineer who ships. I have delivered 10+ live products, including 
 <a href="https://github.com/Ipsita-Mondal?tab=repositories"><img src="assets/view-more.svg" alt="View more repositories" width="92%" /></a>
 
 </div>
+
+[Cyted](https://cyted-neon.vercel.app/) ([code](https://github.com/Ipsita-Mondal/Cyted)) · [Acorn-Hindsight](https://github.com/Ipsita-Mondal/Acorn-Hindsight) · [Talora](https://hr-frontend-54b2.vercel.app) ([frontend](https://github.com/Ipsita-Mondal/Talora-frontend), [backend](https://github.com/Ipsita-Mondal/Talora-backend))
+
+<details>
+<summary>Read as text</summary>
 
 **Cyted: multi-LLM AI visibility platform** ([live demo](https://cyted-neon.vercel.app/) · [code](https://github.com/Ipsita-Mondal/Cyted))
 Compares how OpenAI, Claude, Gemini and Grok rank a brand, using buyer-intent prompts, structured extraction and visibility scoring. Async pipeline on BullMQ and Redis. Received INR 50,000 in funding.
@@ -100,9 +126,14 @@ Role-based platform for candidates, recruiters and admins: authentication, job d
 
 **More repositories:** [Rumi](https://github.com/Ipsita-Mondal/Rumi) · [Facility Management System](https://github.com/Ipsita-Mondal/facility-management-system) · [Intranote AI](https://github.com/Ipsita-Mondal/Intranote-AI) · [Order Supervisor](https://github.com/Ipsita-Mondal/order-supervisor) · [DSA-Cpp](https://github.com/Ipsita-Mondal/DSA-Cpp) · [Acorn](https://github.com/Ipsita-Mondal/Acorn) · [british-auction](https://github.com/Ipsita-Mondal/british-auction) ([live](https://british-auction.vercel.app)) · [docscan-platform](https://github.com/Ipsita-Mondal/docscan-platform) · [PUNCH.IT](https://github.com/Ipsita-Mondal/PUNCH.IT) · [Visual-AI-Agent](https://github.com/Ipsita-Mondal/Visual-AI-Agent) · [Strand](https://github.com/Ipsita-Mondal/Strand) · [Kamai](https://github.com/Ipsita-Mondal/Kamai) · [Portfolio](https://ipsita-new-portfolio.vercel.app) ([code](https://github.com/Ipsita-Mondal/ipsita-portfolio))
 
+</details>
+
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Open source
+<img src="assets/ch-multiplayer.svg" width="100%" alt="multiplayer chapter" />
+
+<details>
+<summary>Read as text</summary>
 
 | Project | Language | Contribution |
 |---|---|---|
@@ -110,17 +141,22 @@ Role-based platform for candidates, recruiters and admins: authentication, job d
 | Gulliver | Python | Approved PRs: lint rule for join conditions that never link the tables; column validation in incremental models |
 | PlugBrain | Kotlin | Merged PR: fixed invalid subtraction challenges, with unit tests |
 
+</details>
+
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Recognition
+<img src="assets/ch-trophies.svg" width="100%" alt="trophies chapter" />
+
+<details>
+<summary>Read as text</summary>
 
 Winner of Project Showcase 2024, the Blockchain Innovation Competition and the Bot Bonanza Ideathon. Second place at the Vingo Campus Coding Challenge (Top 2 in India).
 
+</details>
+
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## GitHub history
-
-My previous GitHub account recorded **2,138 contributions in its last year of activity**, built up over three years of steady work. That account was suspended and I have an appeal open with GitHub support. This account is where my work continues: the repositories here keep their original commit history, and nothing has been backdated.
+<img src="assets/ch-lost.svg" width="100%" alt="lost chapter" />
 
 <div align="center">
 
@@ -130,9 +166,23 @@ My previous GitHub account recorded **2,138 contributions in its last year of ac
 
 </div>
 
+<details>
+<summary>Read as text</summary>
+
+My previous GitHub account recorded **2,138 contributions in its last year of activity**, built up over three years of steady work. That account was suspended and I have an appeal open with GitHub support. This account is where my work continues: the repositories here keep their original commit history, and nothing has been backdated.
+
+</details>
+
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## GitHub stats
+<img src="assets/ch-respawn.svg" width="100%" alt="respawn chapter" />
+
+<details>
+<summary>Read as text</summary>
+
+I build things that work today and don't become a problem six months later.
+
+</details>
 
 <div align="center">
 
@@ -149,12 +199,4 @@ My previous GitHub account recorded **2,138 contributions in its last year of ac
 
 </div>
 
----
-
-<div align="center">
-
-I build things that work today and don't become a problem six months later.
-
 <img src="assets/footer.svg" width="100%" alt="" />
-
-</div>
