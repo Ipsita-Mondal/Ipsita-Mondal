@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ipsita%20Mondal&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Full-Stack%20AI%20Engineer&descAlignY=60&descSize=20" alt="Ipsita Mondal" width="100%" />
+<img src="assets/hero.svg" alt="Ipsita Mondal, Full-Stack AI Engineer" width="100%" />
 
-<a href="https://github.com/Ipsita-Mondal"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=4FC3F7&center=true&vCenter=true&width=640&lines=I+ship+AI+products+end+to+end;LLM+APIs+%C2%B7+RAG+%C2%B7+Agents+%C2%B7+MCP;React+%C2%B7+Next.js+%C2%B7+React+Native;10%2B+live+products+delivered" alt="Typing animation" /></a>
+<a href="#about"><img src="assets/nav-about.svg" alt="About" width="180" /></a>
+<a href="#featured-work"><img src="assets/nav-work.svg" alt="Featured work" width="180" /></a>
+<a href="#tech-stack"><img src="assets/nav-stack.svg" alt="Tech stack" width="180" /></a>
 
 ![Location](https://img.shields.io/badge/Bangalore-India-203a43?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Status](https://img.shields.io/badge/Available-Immediately-2ea043?style=for-the-badge)
@@ -58,6 +60,16 @@ Full-Stack AI Engineer who ships. I have delivered 10+ live products, including 
 </div>
 
 ## Featured work
+
+<div align="center">
+
+<a href="https://cyted-neon.vercel.app/"><img src="assets/card-cyted.svg" alt="Cyted" width="30%" /></a>
+<a href="https://github.com/Ipsita-Mondal/Acorn-Hindsight"><img src="assets/card-acorn.svg" alt="Acorn-Hindsight" width="30%" /></a>
+<a href="https://hr-frontend-54b2.vercel.app"><img src="assets/card-talora.svg" alt="Talora" width="30%" /></a>
+
+<a href="https://github.com/Ipsita-Mondal?tab=repositories"><img src="assets/view-more.svg" alt="View more repositories" width="92%" /></a>
+
+</div>
 
 **Cyted: multi-LLM AI visibility platform** ([live demo](https://cyted-neon.vercel.app/) · [code](https://github.com/Ipsita-Mondal/Cyted))
 Compares how OpenAI, Claude, Gemini and Grok rank a brand, using buyer-intent prompts, structured extraction and visibility scoring. Async pipeline on BullMQ and Redis. Received INR 50,000 in funding.
